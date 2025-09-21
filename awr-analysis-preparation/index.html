@@ -1,0 +1,879 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../output-extraction/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.20">
+    
+    
+      
+        <title>AWR Analysis Preparation - AWR Analysis</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.e53b48f4.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Merriweather+Sans:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Merriweather Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#awr-analysis-preparation" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="AWR Analysis" class="md-header__button md-logo" aria-label="AWR Analysis" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AWR Analysis
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              AWR Analysis Preparation
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="deep-purple"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="deep-orange"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AWR Analysis" class="md-nav__button md-logo" aria-label="AWR Analysis" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AWR Analysis
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    OVERVIEW
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    AWR Analysis Preparation
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    AWR Analysis Preparation
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#technical-details" class="md-nav__link">
+    <span class="md-ellipsis">
+      Technical Details
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      SUMMARY
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#awr-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      AWR DATA
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hostwise-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      HOSTWISE ANALYSIS
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#database-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      DATABASE ANALYSIS
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#placements-and-pricing" class="md-nav__link">
+    <span class="md-ellipsis">
+      PLACEMENTS AND PRICING
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../output-extraction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Output Extraction
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#technical-details" class="md-nav__link">
+    <span class="md-ellipsis">
+      Technical Details
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      SUMMARY
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#awr-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      AWR DATA
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hostwise-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      HOSTWISE ANALYSIS
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#database-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      DATABASE ANALYSIS
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#placements-and-pricing" class="md-nav__link">
+    <span class="md-ellipsis">
+      PLACEMENTS AND PRICING
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="awr-analysis-preparation">AWR Analysis Preparation</h1>
+<p>This document is about preparing the AWR Anlysis Report which is crucial for providing instances based on thier requirement and various possibilities to increase productivity.</p>
+<h2 id="technical-details">Technical Details</h2>
+<ul>
+<li><strong>DB Name</strong></li>
+</ul>
+<p>DB name refers to the name of the database. It is an identifier used to distinguish one database from another within a database management system (DBMS). For example, in Oracle databases, the DB name is the unique name given to a database instance.</p>
+<ul>
+<li><strong>Read Throughput</strong></li>
+</ul>
+<p>Read Throughput measures the rate at which data is read from a storage system, typically in megabytes per second (MB/s) or gigabytes per second (GB/s). It indicates the performance of read operations in a database or storage environment.</p>
+<ul>
+<li><strong>Instance Name</strong></li>
+</ul>
+<p>Instance Name refers to the name of a specific instance of a database. A database instance is a set of memory structures and background processes that access a database. In multi-instance databases like Oracle RAC (Real Application Clusters), each instance has a unique name.</p>
+<ul>
+<li><strong>Write Throughput</strong></li>
+</ul>
+<p>Write Throughput measures the rate at which data is written to a storage system, usually expressed in MB/s or GB/s. It indicates the performance of write operations in a database or storage environment.</p>
+<ul>
+<li><strong>Host Name</strong></li>
+</ul>
+<p>Host Name is the name of the server or machine where the database or application is running. It is used to identify the physical or virtual machine in a network.</p>
+<ul>
+<li><strong>SGA (System Global Area)</strong></li>
+</ul>
+<p>SGA is a shared memory area that contains data and control information for an Oracle database instance. It includes various memory components like the database buffer cache, shared pool, and redo log buffer, essential for database operations and performance.</p>
+<ul>
+<li><strong>Elapsed Time</strong></li>
+</ul>
+<p>Elapsed Time refers to the total time taken to complete a particular task or operation, from start to finish. In database performance metrics, it can represent the time taken for a query to execute or a batch process to complete.</p>
+<ul>
+<li><strong>PGA (Program Global Area)</strong></li>
+</ul>
+<p>PGA is a memory area that contains data and control information exclusively for a server process in Oracle databases. It is allocated when a process is started and is used for things like sort operations and session memory.</p>
+<ul>
+<li><strong>DB Time</strong></li>
+</ul>
+<p>DB Time is the total time spent by the database server processing user requests, including CPU time and wait time. It is a key performance metric for assessing database load and efficiency.</p>
+<ul>
+<li><strong>Read IOPS</strong></li>
+</ul>
+<p>Read IOPS (Input/Output Operations Per Second) measures the number of read operations performed by the storage system per second. It is a crucial metric for understanding the read performance of storage devices.</p>
+<ul>
+<li><strong>CPU's</strong></li>
+</ul>
+<p>CPU's (Central Processing Units) refers to the processors in a server or machine that handle the execution of tasks. This can include the number of physical CPUs and the number of cores within each CPU.</p>
+<ul>
+<li><strong>Write IOPS</strong></li>
+</ul>
+<p>Write IOPS measures the number of write operations performed by the storage system per second. It is a key metric for understanding the write performance of storage devices.</p>
+<ul>
+<li><strong>Cores</strong></li>
+</ul>
+<p>Cores refer to the individual processing units within a CPU. Modern CPUs have multiple cores, allowing them to perform multiple tasks simultaneously. The number of cores is a significant factor in determining a CPU’s processing power.</p>
+<ul>
+<li><strong>Memory</strong></li>
+</ul>
+<p>Memory refers to the physical RAM (Random Access Memory) available in a system. It is used to store data temporarily for quick access by the CPU. More memory allows for better performance, especially for applications and databases that require large amounts of data to be processed quickly.</p>
+<ul>
+<li><strong>Total Throughput</strong></li>
+</ul>
+<p>Total throughput refers to the total amount of data processed by a system or network in a given period of time. It is often measured in terms of data transfer rate, such as megabytes per second (MB/s) or gigabits per second (Gbps). Throughput is a critical metric for assessing the performance of storage systems, networks, and databases, indicating how efficiently data is being handled.</p>
+<ul>
+<li><strong>Total IOPS (Input/Output Operations Per Second)</strong></li>
+</ul>
+<p>Total IOPS measures the number of input/output operations a storage system can handle per second. It is a key performance indicator for storage devices like SSDs, HDDs, and SANs, especially in environments with high transaction rates. Higher IOPS indicates better performance, as it means the storage system can handle more read/write operations in a given time frame.</p>
+<ul>
+<li><strong>CPU’s Total Capacity</strong></li>
+</ul>
+<p>CPU’s total capacity refers to the total processing power of a CPU, typically measured in gigahertz (GHz) and core count. It can be described as the cumulative computational ability of all the cores in a CPU, determining how many tasks it can handle simultaneously and how fast it can process data. Factors like clock speed, number of cores, and architectural efficiency contribute to the total capacity of a CPU.</p>
+<ul>
+<li><strong>ORA Use</strong></li>
+</ul>
+<p>ORA use likely refers to Oracle database usage. In a database context, ORA (short for Oracle) is used to indicate metrics or statistics related to the utilization and performance of an Oracle database system. This can include various aspects like CPU usage, memory usage, disk I/O, and database transactions, helping administrators optimize and monitor the database’s performance.</p>
+<ul>
+<li><strong>Source CPU’s HT Factor</strong></li>
+</ul>
+<p>Source CPU’s HT (Hyper-Threading) factor refers to the use of Intel’s Hyper-Threading Technology in the source CPU. Hyper-Threading allows a single physical processor core to behave like two logical cores, enabling better utilization of the CPU resources and improving parallelism. The HT factor indicates whether Hyper-Threading is enabled and to what extent it enhances the CPU’s ability to handle concurrent threads.</p>
+<ul>
+<li><strong>Estimated AZURE vCPU</strong></li>
+</ul>
+<p>Estimated Azure vCPU refers to the virtual CPU equivalent in Microsoft Azure’s cloud computing environment. A vCPU (virtual CPU) is a unit of computational resource in Azure's virtual machines. Estimating Azure vCPUs involves determining the number of virtual CPUs needed based on the workload requirements, often by translating physical CPU cores from on-premises systems to Azure's virtual environment. This estimation helps in planning and migrating workloads to Azure, ensuring adequate performance and resource allocation.</p>
+<h2 id="summary">SUMMARY</h2>
+<p>By Default these are the sheets which are available in the Analysis Template.</p>
+<ul>
+<li>AWR data</li>
+<li>Host wise analysis</li>
+<li>Database analysis</li>
+<li>Placements</li>
+<li>Cost</li>
+<li>Multiple factor</li>
+</ul>
+<h2 id="awr-data">AWR DATA</h2>
+<table>
+<thead>
+<tr>
+<th><strong>Manual Input</strong></th>
+<th><strong>Automatically Detected</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DB name</td>
+<td>Total throughput</td>
+</tr>
+<tr>
+<td>Read Throughput</td>
+<td>Total IOPS</td>
+</tr>
+<tr>
+<td>Instance Name</td>
+<td>CPU’s total capacity</td>
+</tr>
+<tr>
+<td>Write Throughput</td>
+<td>ORA use</td>
+</tr>
+<tr>
+<td>CPU</td>
+<td>Source CPU’s HT factor</td>
+</tr>
+<tr>
+<td>Cores</td>
+<td>Estimated AZURE vCPU</td>
+</tr>
+<tr>
+<td>Memory</td>
+<td></td>
+</tr>
+<tr>
+<td>Host NAME</td>
+<td></td>
+</tr>
+<tr>
+<td>Elapsed Time (mins)</td>
+<td></td>
+</tr>
+<tr>
+<td>DB Time</td>
+<td></td>
+</tr>
+<tr>
+<td>SGA</td>
+<td></td>
+</tr>
+<tr>
+<td>PGA</td>
+<td></td>
+</tr>
+<tr>
+<td>DB IO Read (IOPS)</td>
+<td></td>
+</tr>
+<tr>
+<td>DB IO Write (IOPS)</td>
+<td></td>
+</tr>
+<tr>
+<td>DB IO Read (BPS)</td>
+<td></td>
+</tr>
+<tr>
+<td>DB IO Write (BPS)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Refer to the screenshots attached below</strong></p>
+<p><strong>1. Values to enter from the Output File</strong></p>
+<p><img alt="alt text" src="../assets/formout1.jpg" /></p>
+<p><img alt="alt text" src="../assets/fromout2.jpg" /></p>
+<p><strong>2. Manually entered data in the AWR Data sheet.</strong></p>
+<p><img alt="alt text" src="../assets/23.jpg" /></p>
+<p><strong>3. Automatically detected values..</strong></p>
+<p><img alt="alt text" src="../assets/24.jpg" /></p>
+<p>!!! note "Formulas used in AWR DATA sheet to detect data"</p>
+<pre><code>    Total throughput (read throughput + write throughput)
+
+    Total IPOS = (read IPOS + write IOPS)
+
+    CPU total capacity = (Elapsed time * 60 * CPUs)
+
+    ORA use = (SGA+PGA/1024)
+
+    Source CPU HT factor = (CPUs / cores)
+
+    Est azure vCPUs = Elapsed time + DB Time * ('Multiplier Factors'!$C$4 * 'Multiplier Factors'!$C$2 * 'Multiplier Factors'!C$8)/S3
+</code></pre>
+<h2 id="hostwise-analysis">HOSTWISE ANALYSIS</h2>
+<p>Host wise analysis will be automatically populated with the data provided in the AWR data sheet when the Existing Hostnames are entered in the designated Coloumn. If in case the data is not detected automatically it can also be entered manually.</p>
+<p>These are the data’s which will be available in the hostwise analysis.</p>
+<ul>
+<li>Host</li>
+<li>Memory</li>
+<li>Total throughput</li>
+<li>Total IOPS</li>
+<li>Est’d azure vCPUs’</li>
+<li>Total Req vCPUs w/OS</li>
+<li>Total Req Memory w/OS</li>
+<li>Existing CPU</li>
+<li>Existing Memory</li>
+</ul>
+<p>Refer to Screenshots attached</p>
+<p><img alt="alt text" src="../assets/25.jpg" /></p>
+<h2 id="database-analysis">DATABASE ANALYSIS</h2>
+<p>Same as the Hostwise Analysis sheet the required data will populated automatically once the DB Name is entered in the designated Coloumn. But there are three exemptions which will not be auto populated.</p>
+<ol>
+<li>
+<p>RAC - Verify with the AWR's or any info shared by the client and Populate manually</p>
+</li>
+<li>
+<p>ACTUAL STORAGE - Storage details for the Database will not be available in the AWR's, gather them from the dbspace.lst files or other files shared by the client. In the case of Storage details not available assume as <strong>1 TB.</strong></p>
+</li>
+<li>
+<p>ENVIRONMENT - Verify with .xls or any other files which can help in determining the Environments.</p>
+</li>
+</ol>
+<p>These are the data’s which will be available in Database Analysis Sheet.</p>
+<ul>
+<li>Database name</li>
+<li>Memory</li>
+<li>Total IOPS</li>
+<li>Total throughput</li>
+<li>Estimated vCPU</li>
+<li>RAC</li>
+<li>Actual storage</li>
+<li>Storage 1.25% (Projected growth)</li>
+<li>Storage snapshot (128%)</li>
+<li>Backups RMAN (BLOB)</li>
+<li>DB type</li>
+</ul>
+<p><strong>Refer to the screenshots attached</strong></p>
+<p><img alt="alt text" src="../assets/26.jpg" /></p>
+<p>!!! note "Formulas used in DATABASE ANALYSIS sheet to get storage details"</p>
+<pre><code>    Storage 1.25% (Projected growth) = (1.25*actual storage) 
+    Storage snapshot (128%) = (1.28*actual storage)
+    Backups RMAN (BLOB) = (5*actual storage)
+</code></pre>
+<h2 id="placements-and-pricing">PLACEMENTS AND PRICING</h2>
+<p>The document will help us to learn about</p>
+<ul>
+<li>Selecting VM's on Azure based on the VCPU and Memory requirement.</li>
+<li>Azure pricing calculator and exporting the pricing details.</li>
+<li>We will learn about the formula of Calculating a 3-year reserved instance in the Azure pricing   calculator.</li>
+</ul>
+<p>STEPS INVOLVED:</p>
+<ul>
+<li>
+<p>Follow the link provided below to land on Azure pricing calculator website.</p>
+<p><a href="https://azure.microsoft.com/en-in/pricing/calculator/">AZURE PRICING CALCULATOR</a></p>
+</li>
+<li>
+<p>Add neccesary products required from the available services. Usally in our usecase we use Virtual Machines and Storage Accounts.</p>
+<p><img alt="alt text" src="../assets/27.jpg" /></p>
+</li>
+<li>
+<p>Scroll down to access the products chosen and choose from the various options provided.</p>
+<p><img alt="alt text" src="../assets/28.jpg" /></p>
+</li>
+<li>
+<p>Choose the region based on the requested or by default East US.</p>
+</li>
+<li>Select the Operating System for the VM from either Windows or Linux based on the ask.</li>
+<li>
+<p>Choose the Instance required based on the Data gathered in the DATABASE ANALYSIS SHEET. For detailed view of Throughputs and IOPS of the VM's use this external website. <a href="https://cloudprice.net/">Cloud Price</a></p>
+</li>
+<li>
+<p>Select pay as you go and save the VM config.</p>
+</li>
+<li>Copy the configured pricing link and paste it on the COST SHEET in your AWR Analysis.</li>
+</ul>
+<p><strong>Pricing Export :</strong></p>
+<p>In order to calculate the 3yr RI cost and to prepare Proposals we have to download the configured service using the Export icon.</p>
+<p><img alt="alt text" src="../assets/29.jpg" /></p>
+<p>??? info "Points to Remember"</p>
+<pre><code>1.  We cannot assign TWO VM’s for the Same Instance in the case of RAC Database.
+
+2.  Always Go for E-Series and M-Series. DS-Series is costly compared to the E and M series.
+
+3.  _v5 is a better option compared to the _v3
+
+4.  For Linux the fixed vCPU factor is 2.
+
+5.  We can reduce the RAM factor to 1.25 if the AWR data is only for 9 hours.
+
+6.  1 VM can host only same major version databases
+
+7.  Payment and non-payment databases cannot be on same host
+
+8.  Mv1 series should be taken into account only if E series and Mv3 series doesn’t suffice as Mv1 series uses old gen CPUs.
+
+9.  AIX Based Systems use the same Multiplier factors as SOLARIS with 8 as vCPU HT Factor.
+
+10. In the case of throughput High Data Points . Go for a suggestion from Senior Engineers.
+
+11. It is not necessary to go with the One on One sizing in the case of placements in IAAS, the best possible Way is preferable.
+
+12. In the case of %DB Time is less than 70-75%, we can alter the formula by multiplying the Estd. VCPUs by %DB Time/100.
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href=".." class="md-footer__link md-footer__link--prev" aria-label="Previous: OVERVIEW">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                OVERVIEW
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../output-extraction/" class="md-footer__link md-footer__link--next" aria-label="Next: Output Extraction">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Output Extraction
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["navigation.footer"], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+    
+  </body>
+</html>
